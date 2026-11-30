@@ -1,8 +1,8 @@
 ---
-title: Getting Started
+title: Business Workflows
 excerpt: ''
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   title: ''
   description: ''
