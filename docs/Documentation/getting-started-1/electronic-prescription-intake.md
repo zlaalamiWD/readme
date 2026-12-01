@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-# Integration Workflow A- HD as Prescription Intake Pharmacy (eRx / Surescripts/Fax)
+# Integration Workflow- HD as Prescription Intake Pharmacy (eRx / Surescripts/Fax)
 
 Use this workflow when HealthDyne is the receiving pharmacy and the prescriber sends an electronic prescription through Surescripts or fax.
 
