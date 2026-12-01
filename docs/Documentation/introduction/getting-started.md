@@ -79,43 +79,10 @@ HealthDyne provides separate testing and production environments to support safe
 
 The following are the documented base URLs for the Pharmacy APIs.
 
-<Table>
-  <thead>
-    <tr>
-      <th>
-        Environment
-      </th>
-
-      <th>
-        URL
-      </th>
-    </tr>
-  </thead>
-
-  <tbody>
-    <tr>
-      <td>
-        Test / UAT
-      </td>
-
-      <td>
-        [https://api.uat-healthdyne.com/v2](https://api.uat-healthdyne.com/v2)
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        Production
-      </td>
-
-      <td>
-        [https://api.healthdyne.com/v2](https://api.healthdyne.com/v2)
-
-        `HealthDyne-Subscription-Key`
-      </td>
-    </tr>
-  </tbody>
-</Table>
+| Environment | URL                                                                    |
+| ----------- | ---------------------------------------------------------------------- |
+| Test / UAT  | [https://api.uat-healthdyne.com/v2](https://api.uat-healthdyne.com/v2) |
+| Production  | [https://api.healthdyne.com/v2](https://api.healthdyne.com/v2)         |
 
 #### API Authentication and Authorization
 
@@ -265,8 +232,6 @@ Recommended client action: Determine whether the request was accepted before ret
 | 401 Unauthorized          | Authentication or authorization failure                             |
 | Co409 Conflict            | Conflicting or duplicate request, where supported                   |
 | 500 Internal Server Error | Server-side processing failure                                      |
-
-<br />
 
 ### Understanding the Pharmacy Integration Lifecycle
 
